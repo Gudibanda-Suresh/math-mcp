@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: math-mcp
+
+  ai:
+    mcp:
+      server:
+        name: math-mcp
+        version: 1.0.0
+        protocol: STREAMABLE
+        type: SYNC
